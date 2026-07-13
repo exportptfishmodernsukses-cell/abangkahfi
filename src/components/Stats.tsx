@@ -25,12 +25,6 @@ export const Stats: React.FC = () => {
             value: t('productVarieties.value'),
             label: t('productVarieties.label'),
             suffix: '+'
-        },
-        {
-            icon: Users,
-            value: t('certifiedSuppliers.value'),
-            label: t('certifiedSuppliers.label'),
-            suffix: '+'
         }
     ];
 
@@ -41,7 +35,7 @@ export const Stats: React.FC = () => {
             <div className="absolute bottom-0 right-0 w-96 h-96 bg-brand-green/5 rounded-full blur-3xl"></div>
 
             <div className="container mx-auto px-6 relative z-10">
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
                     {stats.map((stat, index) => (
                         <div
                             key={index}

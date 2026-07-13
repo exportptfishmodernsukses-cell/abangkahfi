@@ -120,7 +120,7 @@
             "label": "Varietas Produk"
         },
         "certifiedSuppliers": {
-            "value": "15",
+            "value": "100",
             "label": "Supplier Terpercaya"
         }
     },
@@ -191,6 +191,14 @@
             "dorang": {
                 "title": "Ikan Dorang",
                 "description": "Ikan dorang segar Indonesia"
+            },
+            "mackerelnew1": {
+                "title": "Ikan Makarel Segar (Koleksi Baru)",
+                "description": "Tangkapan makarel segar harian dalam jumlah besar"
+            },
+            "mackerelnew2": {
+                "title": "Ikan Makarel Berkualitas",
+                "description": "Makarel segar siap untuk diproses dan diekspor"
             }
         }
     },

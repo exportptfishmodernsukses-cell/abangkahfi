@@ -120,7 +120,7 @@
             "label": "製品種類"
         },
         "certifiedSuppliers": {
-            "value": "15",
+            "value": "100",
             "label": "信頼できるサプライヤー"
         }
     },
@@ -191,6 +191,14 @@
             "dorang": {
                 "title": "ドラング魚",
                 "description": "新鮮なインドネシア産ドラング魚"
+            },
+            "mackerelnew1": {
+                "title": "新鮮なサバ (新コレクション)",
+                "description": "毎日大量に水揚げされる新鮮なサバ"
+            },
+            "mackerelnew2": {
+                "title": "高品質なサバ",
+                "description": "加工および輸出用の新鮮なサバ"
             }
         }
     },

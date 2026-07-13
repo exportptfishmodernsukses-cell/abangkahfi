@@ -9,7 +9,7 @@ export const FloatingWhatsApp: React.FC = () => {
     const t = useTranslations('floatingWhatsApp');
 
     const openWhatsApp = () => {
-        const phone = '6289512691579';
+        const phone = '62895413531661';
         const message = encodeURIComponent(t('defaultMessage'));
         window.open(`https://wa.me/${phone}?text=${message}`, '_blank');
     };

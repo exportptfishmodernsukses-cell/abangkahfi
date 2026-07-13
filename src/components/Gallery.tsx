@@ -48,6 +48,16 @@ export const Gallery: React.FC = () => {
       src: "/img/ikandorang.jpeg",
       title: t('images.dorang.title'),
       description: t('images.dorang.description')
+    },
+    {
+      src: "/img/WhatsApp Image 2026-01-31 at 12.4baru0.08.jpeg",
+      title: t('images.mackerelnew1.title'),
+      description: t('images.mackerelnew1.description')
+    },
+    {
+      src: "/img/WhatsApp Image 2026-01-31 at 12baruuu.40.09.jpeg",
+      title: t('images.mackerelnew2.title'),
+      description: t('images.mackerelnew2.description')
     }
   ];
 

@@ -26,7 +26,7 @@ export const OrderForm: React.FC = () => {
 
     const sendToWhatsApp = () => {
         const { name, product, quantity, port, message } = formData;
-        const whatsappNumber = '6289512691579'; // Company WhatsApp number
+        const whatsappNumber = '62895413531661'; // Company WhatsApp number
         const text = `${t('whatsapp.greeting')}
 
 ${t('whatsapp.name')}: ${name || '-'}
@@ -219,7 +219,7 @@ ${t('email.message')}: ${message || '-'}`;
                                     <div className="space-y-3 text-sm">
                                         <div className="flex items-center gap-3">
                                             <Phone className="w-5 h-5 text-brand-green flex-shrink-0" />
-                                            <span className="text-gray-300">+62 895-1269-1579</span>
+                                            <span className="text-gray-300">+62 895-4135-31661</span>
                                         </div>
                                         <div className="flex items-center gap-3">
                                             <Mail className="w-5 h-5 text-brand-green flex-shrink-0" />

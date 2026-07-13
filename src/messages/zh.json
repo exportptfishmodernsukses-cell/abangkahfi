@@ -120,7 +120,7 @@
             "label": "产品品种"
         },
         "certifiedSuppliers": {
-            "value": "15",
+            "value": "100",
             "label": "可信供应商"
         }
     },
@@ -191,6 +191,14 @@
             "dorang": {
                 "title": "多朗鱼",
                 "description": "新鲜的印尼多朗鱼"
+            },
+            "mackerelnew1": {
+                "title": "新鲜鲭鱼 (新系列)",
+                "description": "每日大量新鲜捕获的鲭鱼"
+            },
+            "mackerelnew2": {
+                "title": "优质鲭鱼",
+                "description": "新鲜鲭鱼，可供加工和出口"
             }
         }
     },

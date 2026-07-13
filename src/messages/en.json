@@ -120,7 +120,7 @@
             "label": "Product Varieties"
         },
         "certifiedSuppliers": {
-            "value": "15",
+            "value": "100",
             "label": "Trusted Suppliers"
         }
     },
@@ -191,6 +191,14 @@
             "dorang": {
                 "title": "Dorang Fish",
                 "description": "Fresh Indonesian dorang fish"
+            },
+            "mackerelnew1": {
+                "title": "Fresh Mackerel (New Collection)",
+                "description": "Daily fresh catch of mackerel in large quantities"
+            },
+            "mackerelnew2": {
+                "title": "Quality Mackerel",
+                "description": "Fresh mackerel ready for processing and export"
             }
         }
     },
