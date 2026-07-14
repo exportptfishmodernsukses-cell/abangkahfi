@@ -58,6 +58,56 @@ export const Gallery: React.FC = () => {
       src: "/img/WhatsApp Image 2026-01-31 at 12baruuu.40.09.jpeg",
       title: t('images.mackerelnew2.title'),
       description: t('images.mackerelnew2.description')
+    },
+    {
+      src: "/img/WhatsApp Image 2026-07-04 at 23.38.01.jpeg",
+      title: t('images.new_img_1.title'),
+      description: t('images.new_img_1.description')
+    },
+    {
+      src: "/img/WhatsApp Image 2026-07-04 at 23.38.02.jpeg",
+      title: t('images.new_img_2.title'),
+      description: t('images.new_img_2.description')
+    },
+    {
+      src: "/img/WhatsApp Image 2026-07-04 at 23.38.04.jpeg",
+      title: t('images.new_img_3.title'),
+      description: t('images.new_img_3.description')
+    },
+    {
+      src: "/img/WhatsApp Image 2026-07-04 at 23.38.07.jpeg",
+      title: t('images.new_img_4.title'),
+      description: t('images.new_img_4.description')
+    },
+    {
+      src: "/img/WhatsApp Image 2026-07-04 at 23.38.09.jpeg",
+      title: t('images.new_img_5.title'),
+      description: t('images.new_img_5.description')
+    },
+    {
+      src: "/img/WhatsApp Image 2026-07-04 at 23.38.097.jpeg",
+      title: t('images.new_img_6.title'),
+      description: t('images.new_img_6.description')
+    },
+    {
+      src: "/img/WhatsApp Image 2026-07-04 at 23.38.10.jpeg",
+      title: t('images.new_img_7.title'),
+      description: t('images.new_img_7.description')
+    },
+    {
+      src: "/img/WhatsApp Image 2026-07-04 at 23.39.55.jpeg",
+      title: t('images.new_img_8.title'),
+      description: t('images.new_img_8.description')
+    },
+    {
+      src: "/img/WhatsApp Image 2026-07-04 at 23.39.5589.jpeg",
+      title: t('images.new_img_9.title'),
+      description: t('images.new_img_9.description')
+    },
+    {
+      src: "/img/WhatsApp Image 2026-07-04 at 23.39.56.jpeg",
+      title: t('images.new_img_10.title'),
+      description: t('images.new_img_10.description')
     }
   ];
 
