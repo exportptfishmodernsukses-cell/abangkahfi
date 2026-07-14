@@ -49,7 +49,7 @@ export const Footer: React.FC = () => {
               </li>
               <li className="flex items-center gap-3 text-gray-400">
                 <Phone className="w-5 h-5 text-brand-green flex-shrink-0" />
-                <a href="tel:+6289512691579" className="text-sm hover:text-brand-green transition-colors">+62 895-1269-1579</a>
+                <a href="tel:+62895413531661" className="text-sm hover:text-brand-green transition-colors">+62 895-4135-31661</a>
               </li>
               <li className="flex items-center gap-3 text-gray-400">
                 <Mail className="w-5 h-5 text-brand-green flex-shrink-0" />
